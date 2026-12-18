@@ -31,3 +31,7 @@ Route::get('/lien-ket', function () {
     $html .= '<p><a href="' . route('xinchao', ['ten' => 'Hoa']) . '">Chào cô Hoa</a>: ' . route('xinchao', ['ten' => 'Hoa']) . '</p>';
     return $html;
 })->name('links');
+Route::get('/lien-he', function () {
+    return 'Liên hệ: Khoa Công nghệ thông tin - Trường Cao đẳng nghề Bách khoa Hà Nội - Email: cntt@hactech.edu.vn';
+})->name('lienhe');
+
